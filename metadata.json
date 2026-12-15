@@ -1,0 +1,10 @@
+{
+  "name": "Weather",
+  "description": "Modern, responsive weather application featuring real-time local weather, 24-hour hourly forecasts, 7-day outlooks, air quality, weather radar map, and clothing suggestions.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
